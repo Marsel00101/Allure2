@@ -11,7 +11,7 @@ import static org.junit.Assert.assertEquals;
 
 public class Mesto1Test {
 
-    String bearerToken = "сюда_впиши_свой_токен";
+    String bearerToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTMyZjBkMDU5M2Q5MTAwM2Q1MzMxMWUiLCJpYXQiOjE3NjQ5NDYyNDgsImV4cCI6MTc2NTU1MTA0OH0.BzJbO8KxH7tPmhHWsD2q5cza8fyRPLaZQPdbCt3X5XE";
 
     @Before
     public void setUp() {
